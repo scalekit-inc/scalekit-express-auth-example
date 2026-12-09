@@ -21,6 +21,13 @@ What this example includes:
 
 ## 🛠️ Quick start
 
+### Clone the repository
+
+```bash
+git clone https://github.com/scalekit-inc/scalekit-express-auth-example.git
+cd scalekit-express-auth-example
+```
+
 ### Configure Scalekit
 
 Pick one method below.
@@ -31,7 +38,7 @@ Create or update `.env` in the project root:
 
 ```env
 # Replace placeholders with your values
-SCALEKIT_ENV_URL=https://your-env.scalekit.dev
+SCALEKIT_ENVIRONMENT_URL=https://your-env.scalekit.dev
 SCALEKIT_CLIENT_ID=YOUR_CLIENT_ID
 SCALEKIT_CLIENT_SECRET=YOUR_CLIENT_SECRET
 SCALEKIT_REDIRECT_URI=http://localhost:3000/auth/callback
@@ -44,7 +51,7 @@ NODE_ENV=development
 _Method B_ — environment variables:
 
 ```bash
-export SCALEKIT_ENV_URL=https://your-env.scalekit.dev
+export SCALEKIT_ENVIRONMENT_URL=https://your-env.scalekit.dev
 export SCALEKIT_CLIENT_ID=YOUR_CLIENT_ID
 export SCALEKIT_CLIENT_SECRET=YOUR_CLIENT_SECRET
 export SCALEKIT_REDIRECT_URI=http://localhost:3000/auth/callback
@@ -160,7 +167,7 @@ express-scalekit-example/
 
 - **express** ^4.18.2 - Web framework
 - **ejs** ^3.1.10 - Template engine
-- **@scalekit-sdk/node** ^2.0.0 - Official Scalekit Node.js SDK
+- **@scalekit-sdk/node** ^2.24.0 - Official Scalekit Node.js SDK
 - **cookie-parser** ^1.4.6 - Cookie parsing middleware
 - **dotenv** ^16.0.3 - Environment variable management
 

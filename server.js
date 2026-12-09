@@ -6,7 +6,7 @@ const { Scalekit } = require('@scalekit-sdk/node');
 // Environment configuration
 require('dotenv').config();
 const requiredEnvVars = [
-  'SCALEKIT_ENV_URL',
+  'SCALEKIT_ENVIRONMENT_URL',
   'SCALEKIT_CLIENT_ID',
   'SCALEKIT_CLIENT_SECRET',
   'SCALEKIT_REDIRECT_URI'
@@ -21,7 +21,7 @@ if (missingVars.length > 0) {
 
 // Initialize Scalekit client
 const scalekit = new Scalekit(
-  process.env.SCALEKIT_ENV_URL,
+  process.env.SCALEKIT_ENVIRONMENT_URL,
   process.env.SCALEKIT_CLIENT_ID,
   process.env.SCALEKIT_CLIENT_SECRET
 );
@@ -572,7 +572,7 @@ app.use((err, req, res, next) => {
 app.listen(PORT, () => {
   console.log('✅ Server started successfully');
   console.log(`🚀 Listening on http://localhost:${PORT}`);
-  console.log(`📝 Scalekit Environment: ${process.env.SCALEKIT_ENV_URL}`);
+  console.log(`📝 Scalekit Environment: ${process.env.SCALEKIT_ENVIRONMENT_URL}`);
   console.log('\n🔐 Session Management Features:');
   console.log('   ✅ Secure HTTP-only cookies');
   console.log('   ✅ Automatic token refresh via middleware');
