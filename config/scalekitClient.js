@@ -2,7 +2,7 @@ const { ScalekitClient } = require('@scalekit-sdk/node');
 
 // Initialize Scalekit client
 const scalekitClient = new ScalekitClient(
-  process.env.SCALEKIT_ENV_URL,
+  process.env.SCALEKIT_ENVIRONMENT_URL,
   process.env.SCALEKIT_CLIENT_ID,
   process.env.SCALEKIT_CLIENT_SECRET
 );
